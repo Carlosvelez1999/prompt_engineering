@@ -1,0 +1,52 @@
+{
+  "1001": {
+    "estado": "En tránsito",
+    "fecha_entrega": "2025-09-28",
+    "link": "https://rastreo.com/1001"
+  },
+  "1002": {
+    "estado": "Entregado",
+    "fecha_entrega": "2025-09-20",
+    "link": "https://rastreo.com/1002"
+  },
+  "1003": {
+    "estado": "Retrasado",
+    "fecha_entrega": "2025-09-30",
+    "link": "https://rastreo.com/1003"
+  },
+  "1004": {
+    "estado": "Procesando",
+    "fecha_entrega": "2025-09-29",
+    "link": "https://rastreo.com/1004"
+  },
+  "1005": {
+    "estado": "En tránsito",
+    "fecha_entrega": "2025-09-27",
+    "link": "https://rastreo.com/1005"
+  },
+  "1006": {
+    "estado": "Entregado",
+    "fecha_entrega": "2025-09-18",
+    "link": "https://rastreo.com/1006"
+  },
+  "1007": {
+    "estado": "Retrasado",
+    "fecha_entrega": "2025-10-01",
+    "link": "https://rastreo.com/1007"
+  },
+  "1008": {
+    "estado": "Procesando",
+    "fecha_entrega": "2025-09-29",
+    "link": "https://rastreo.com/1008"
+  },
+  "1009": {
+    "estado": "Entregado",
+    "fecha_entrega": "2025-09-15",
+    "link": "https://rastreo.com/1009"
+  },
+  "1010": {
+    "estado": "En tránsito",
+    "fecha_entrega": "2025-09-27",
+    "link": "https://rastreo.com/1010"
+  }
+}
